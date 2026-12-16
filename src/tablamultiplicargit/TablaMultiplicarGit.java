@@ -3,18 +3,18 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package tablamultiplicargit;
-
-/**
- *
- * @author bigbi
- */
 public class TablaMultiplicarGit {
 
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        
+        int tabla;
+        for (int i = 1; i <= 10; i++) {
+            tabla = 7 * i;
+            System.out.println(tabla);
+        }
+            
     }
     
 }
